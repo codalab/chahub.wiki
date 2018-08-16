@@ -13,6 +13,32 @@ and Model Prototyping (RAMP)](https://www.ramp.studio/problems) platform. Provid
 
 Email info@codalab.org and request that we start pulling data from your site, please specify endpoints and the API used to grab this data. Typically this information would include:
 
+```
+{
+    "remote_id": "string-unique-identifier",
+    "title": "Comp title",
+    "description": "Comp description",
+    "created_by": "Competition_organizer_username",
+    "start": "date ISO formatted",
+    "end": "date ISO formatted",
+    "logo": "https://logos.com/logo.png",
+    "phases": [{
+        "index": "0",
+        "start": "date ISO formatted",
+        "end": "date ISO formatted",
+        "name": "Name",
+        "description": "Short desc",
+        "is_active": "True"
+    }],
+    "participants": [{
+        "user": "participant_username"
+    }],
+    "is_active": "True",
+    "participant_count": "10",
+    "prize": "10000"
+}
+```
+
 
 
 ### Active provider
@@ -27,7 +53,7 @@ For example, if you wanted to post a competition (or update an existing one):
 import requests
 
 
-url = "https://chahub.org/api/v1/competitions/"
+url = "https://www.chahub.org/api/v1/competitions/"
 data = {
     "remote_id": "unique-id-for-this-competition-to-be-updated-later",
     "title": "Competition Title",
