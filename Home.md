@@ -13,7 +13,7 @@ and Model Prototyping (RAMP)](https://www.ramp.studio/problems) platform. Provid
 
 Email info@codalab.org and request that we start pulling data from your site, please specify endpoints and the API used to grab this data. Typically this information would include:
 
-```
+```json
 {
     "remote_id": "string-unique-identifier",
     "title": "Comp title",
