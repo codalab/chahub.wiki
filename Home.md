@@ -5,9 +5,17 @@ Chahub is a resource aggregator for machine learning researchers and students. W
 # What is a "provider?"
 
 Providers are sources for machine learning information, like the [Rapid Analytics 
-and Model Prototyping (RAMP)](https://www.ramp.studio/problems) platform.
+and Model Prototyping (RAMP)](https://www.ramp.studio/problems) platform. Providers can actively send data to Chahub (as demonstrated below) or they can request Chahub administrators to pull data from their site daily. 
 
 # How do I become a provider?
+
+### Passive provider
+
+Email info@codalab.org and request that we start pulling data from your site, please specify endpoints and the API used to grab this data. Typically this information would include:
+
+
+
+### Active provider
 
 You must request an API key from a Chahub admin (email info@codalab.org to request this) and then use the [API](https://www.chahub.org/api/v1/) to make requests to add information to Chahub. 
 
