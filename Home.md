@@ -2,6 +2,24 @@
 
 Chahub is a resource aggregator for machine learning researchers and students. We track many machine learning competitions, datasets, and competitors.
 
+# How do I embed it?
+
+You can embed Chahub as an iframe, like how we have on Codalab:
+![image](https://user-images.githubusercontent.com/2185159/49352047-f6a86f00-f66a-11e8-8939-03cf2f6a343d.png)
+
+
+To embed without any preset provider (aka producer):
+
+```html
+<iframe src="https://chahub.org/?embedded=1" frameborder="no"></iframe>
+```
+
+To embed *with* a  preset provider:
+
+```html
+<iframe src="https://chahub.org/?embedded=1&producer=<selected producer id>" frameborder="no"></iframe>
+```
+
 # What is a "provider?"
 
 Providers are sources for machine learning information, like the [Rapid Analytics 
