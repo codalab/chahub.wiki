@@ -20,9 +20,7 @@ or by URL: https://chahub.org/oauth/applications/
 Django client implementation
 ============================
 
-For example, if you were making a client in Django that needed to authorize with Chahub, you could use `social-app-django`
-
-https://github.com/python-social-auth/social-app-django
+For example, if you were making a client in Django that needed to authorize with Chahub, you could use [`social-app-django`](https://github.com/python-social-auth/social-app-django)
 
 ```bash
 $ pip install social-auth-app-django
