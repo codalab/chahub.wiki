@@ -1,4 +1,4 @@
-ChaHub can provide [oauth](https://oauth.net/articles/authentication/) to verified applications.
+ChaHub can provide oauth to verified applications.
 
 Creating OAuth application
 ==========================
